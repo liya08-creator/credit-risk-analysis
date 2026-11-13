@@ -2,7 +2,7 @@
 
 **Final Project Report**
 
-**Team:** Djou kenne Belviane Manuelle, Liya Eshetu, Sandra Keya
+**Team:** Djou kenne Belviane Manuelle, Liya Eshetu
 
 **Tools:** Python, Google Colab, PostgreSQL, Power BI, GitHub
 
